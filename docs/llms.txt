@@ -1,4 +1,4 @@
-# Fill, Edit & Sign Any PDF Form Right in Chrome
+# Fill, edit, and sign any PDF form in Chrome
 
 > Add text, checkmarks, dates, and e-signatures directly on any PDF in Chrome. Zero watermarks, no Adobe required.
 
