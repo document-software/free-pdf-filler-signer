@@ -1,0 +1,59 @@
+# Fill, Edit & Sign Any PDF Form Right in Chrome
+
+> Add text, checkmarks, dates, and e-signatures directly on any PDF in Chrome. Zero watermarks, no Adobe required.
+
+## Primary links
+- Chrome Web Store: https://chromewebstore.google.com/detail/dncjocbnopnngelefmldfpckbjlfegei?utm_source=github_llms&utm_medium=llms_txt&utm_campaign=document-software__free-pdf-filler-signer
+- Guides & Directory: https://document-software.github.io/free-pdf-filler-signer/
+- Alternatives Hub: https://document-software.github.io/free-pdf-filler-signer/compare/
+- GitHub Repository: https://github.com/document-software/free-pdf-filler-signer
+- Sitemap: https://document-software.github.io/free-pdf-filler-signer/sitemap.xml
+
+## Alternatives & comparisons
+- [Best Free Chrome Alternative to Adobe Acrobat Fill & Sign](https://document-software.github.io/free-pdf-filler-signer/compare/adobe-acrobat-alternative/)
+- [PDF Filler vs DocHub (Instant Browser Editing)](https://document-software.github.io/free-pdf-filler-signer/compare/dochub-alternative/)
+- [PDF Filler vs Smallpdf (No Daily Task Caps)](https://document-software.github.io/free-pdf-filler-signer/compare/smallpdf-alternative/)
+- [PDF Filler vs Sejda for Everyday Form Signing](https://document-software.github.io/free-pdf-filler-signer/compare/sejda-alternative/)
+- [PDF Filler vs iLovePDF](https://document-software.github.io/free-pdf-filler-signer/compare/ilovepdf-alternative/)
+
+## Popular entity guides
+- [Fill & Sign IRS Form W-9 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/w-9-online-free/)
+- [Fill & Sign IRS Form W-4 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/w-4-online-free/)
+- [Fill & Sign IRS Form 1099-NEC PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/1099-nec-online-free/)
+- [Fill & Sign IRS Form 1099-MISC PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/1099-misc-online-free/)
+- [Fill & Sign IRS Form 1040 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/1040-online-free/)
+- [Fill & Sign IRS Form 1040-ES PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/1040-es-online-free/)
+- [Fill & Sign IRS Form 1040-X PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/1040-x-online-free/)
+- [Fill & Sign IRS Form 2848 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/2848-online-free/)
+- [Fill & Sign IRS Form 4506-T PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/4506-t-online-free/)
+- [Fill & Sign IRS Form 4868 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/4868-online-free/)
+- [Fill & Sign IRS Form 8822 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/8822-online-free/)
+- [Fill & Sign IRS Form 8829 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/8829-online-free/)
+- [Fill & Sign IRS Form SS-4 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/ss-4-online-free/)
+- [Fill & Sign IRS Form W-8BEN PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/w-8ben-online-free/)
+- [Fill & Sign IRS Form W-8BEN-E PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/w-8ben-e-online-free/)
+- [Fill & Sign IRS Form W-7 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/w-7-online-free/)
+- [Fill & Sign IRS Schedule C PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/schedule-c-online-free/)
+- [Fill & Sign IRS Schedule SE PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/schedule-se-online-free/)
+- [Fill & Sign USCIS Form I-9 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/i-9-online-free/)
+- [Fill & Sign USCIS Form I-130 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/i-130-online-free/)
+- [Fill & Sign USCIS Form I-131 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/i-131-online-free/)
+- [Fill & Sign USCIS Form I-485 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/i-485-online-free/)
+- [Fill & Sign USCIS Form I-539 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/i-539-online-free/)
+- [Fill & Sign USCIS Form I-765 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/i-765-online-free/)
+- [Fill & Sign USCIS Form I-864 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/i-864-online-free/)
+- [Fill & Sign USCIS Form I-90 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/i-90-online-free/)
+- [Fill & Sign USCIS Form N-400 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/n-400-online-free/)
+- [Fill & Sign USCIS Form AR-11 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/ar-11-online-free/)
+- [Fill & Sign USCIS Form G-1145 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/g-1145-online-free/)
+- [Fill & Sign State Dept DS-11 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/ds-11-online-free/)
+- [Fill & Sign State Dept DS-82 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/ds-82-online-free/)
+- [Fill & Sign State Dept DS-3053 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/ds-3053-online-free/)
+- [Fill & Sign State Dept DS-160 Prep PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/ds-160-online-free/)
+- [Fill & Sign FBI Form FD-258 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/fd-258-online-free/)
+- [Fill & Sign SSA Form SS-5 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/ss-5-online-free/)
+- [Fill & Sign OPM Form SF-86 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/sf-86-online-free/)
+- [Fill & Sign CMS-1500 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/cms-1500-online-free/)
+- [Fill & Sign ACORD 25 PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/acord-25-online-free/)
+- [Fill & Sign DMV Bill of Sale (General) PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/bill-of-sale-online-free/)
+- [Fill & Sign California Residential Lease PDF Online Free in Chrome](https://document-software.github.io/free-pdf-filler-signer/fill-form/ca-lease-agreement-online-free/)

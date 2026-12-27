@@ -1,0 +1,302 @@
+[
+  {
+    "form_name": "IRS Form W-9",
+    "category": "Tax (US)",
+    "description": "Request for Taxpayer Identification Number and Certification"
+  },
+  {
+    "form_name": "IRS Form W-4",
+    "category": "Tax (US)",
+    "description": "Employee's Withholding Certificate"
+  },
+  {
+    "form_name": "IRS Form 1099-NEC",
+    "category": "Tax (US)",
+    "description": "Nonemployee Compensation"
+  },
+  {
+    "form_name": "IRS Form 1099-MISC",
+    "category": "Tax (US)",
+    "description": "Miscellaneous Information"
+  },
+  {
+    "form_name": "IRS Form 1040",
+    "category": "Tax (US)",
+    "description": "U.S. Individual Income Tax Return"
+  },
+  {
+    "form_name": "IRS Form 1040-ES",
+    "category": "Tax (US)",
+    "description": "Estimated Tax for Individuals"
+  },
+  {
+    "form_name": "IRS Form 1040-X",
+    "category": "Tax (US)",
+    "description": "Amended U.S. Individual Income Tax Return"
+  },
+  {
+    "form_name": "IRS Form 2848",
+    "category": "Tax (US)",
+    "description": "Power of Attorney and Declaration of Representative"
+  },
+  {
+    "form_name": "IRS Form 4506-T",
+    "category": "Tax (US)",
+    "description": "Request for Transcript of Tax Return"
+  },
+  {
+    "form_name": "IRS Form 4868",
+    "category": "Tax (US)",
+    "description": "Application for Automatic Extension of Time to File"
+  },
+  {
+    "form_name": "IRS Form 8822",
+    "category": "Tax (US)",
+    "description": "Change of Address"
+  },
+  {
+    "form_name": "IRS Form 8829",
+    "category": "Tax (US)",
+    "description": "Expenses for Business Use of Your Home"
+  },
+  {
+    "form_name": "IRS Form SS-4",
+    "category": "Tax (US)",
+    "description": "Application for Employer Identification Number (EIN)"
+  },
+  {
+    "form_name": "IRS Form W-8BEN",
+    "category": "Tax (US)",
+    "description": "Certificate of Foreign Status of Beneficial Owner"
+  },
+  {
+    "form_name": "IRS Form W-8BEN-E",
+    "category": "Tax (US)",
+    "description": "Foreign Entity Beneficial Owner Certificate"
+  },
+  {
+    "form_name": "IRS Form W-7",
+    "category": "Tax (US)",
+    "description": "Application for IRS Individual Taxpayer ID (ITIN)"
+  },
+  {
+    "form_name": "IRS Schedule C",
+    "category": "Tax (US)",
+    "description": "Profit or Loss From Business"
+  },
+  {
+    "form_name": "IRS Schedule SE",
+    "category": "Tax (US)",
+    "description": "Self-Employment Tax"
+  },
+  {
+    "form_name": "USCIS Form I-9",
+    "category": "HR / Immigration",
+    "description": "Employment Eligibility Verification"
+  },
+  {
+    "form_name": "USCIS Form I-130",
+    "category": "Immigration",
+    "description": "Petition for Alien Relative"
+  },
+  {
+    "form_name": "USCIS Form I-131",
+    "category": "Immigration",
+    "description": "Application for Travel Document"
+  },
+  {
+    "form_name": "USCIS Form I-485",
+    "category": "Immigration",
+    "description": "Application to Register Permanent Residence"
+  },
+  {
+    "form_name": "USCIS Form I-539",
+    "category": "Immigration",
+    "description": "Extend/Change Nonimmigrant Status"
+  },
+  {
+    "form_name": "USCIS Form I-765",
+    "category": "Immigration",
+    "description": "Application for Employment Authorization"
+  },
+  {
+    "form_name": "USCIS Form I-864",
+    "category": "Immigration",
+    "description": "Affidavit of Support"
+  },
+  {
+    "form_name": "USCIS Form I-90",
+    "category": "Immigration",
+    "description": "Application to Replace Green Card"
+  },
+  {
+    "form_name": "USCIS Form N-400",
+    "category": "Immigration",
+    "description": "Application for Naturalization"
+  },
+  {
+    "form_name": "USCIS Form AR-11",
+    "category": "Immigration",
+    "description": "Alien's Change of Address Card"
+  },
+  {
+    "form_name": "USCIS Form G-1145",
+    "category": "Immigration",
+    "description": "E-Notification of Application Acceptance"
+  },
+  {
+    "form_name": "State Dept DS-11",
+    "category": "Passport",
+    "description": "U.S. Passport Application"
+  },
+  {
+    "form_name": "State Dept DS-82",
+    "category": "Passport",
+    "description": "U.S. Passport Renewal Application"
+  },
+  {
+    "form_name": "State Dept DS-3053",
+    "category": "Passport",
+    "description": "Statement of Consent for Minor Passport"
+  },
+  {
+    "form_name": "State Dept DS-160 Prep",
+    "category": "Visa",
+    "description": "Nonimmigrant Visa Worksheet & Checklist"
+  },
+  {
+    "form_name": "FBI Form FD-258",
+    "category": "Background Check",
+    "description": "Fingerprint Card Data Fields"
+  },
+  {
+    "form_name": "SSA Form SS-5",
+    "category": "Social Security",
+    "description": "Application for a Social Security Card"
+  },
+  {
+    "form_name": "OPM Form SF-86",
+    "category": "Government",
+    "description": "Questionnaire for National Security Positions"
+  },
+  {
+    "form_name": "CMS-1500",
+    "category": "Healthcare",
+    "description": "Health Insurance Claim Form"
+  },
+  {
+    "form_name": "ACORD 25",
+    "category": "Insurance",
+    "description": "Certificate of Liability Insurance"
+  },
+  {
+    "form_name": "DMV Bill of Sale (General)",
+    "category": "Legal",
+    "description": "Vehicle or Personal Property Bill of Sale"
+  },
+  {
+    "form_name": "California Residential Lease",
+    "category": "Real Estate",
+    "description": "CA Standard Lease Agreement PDF"
+  },
+  {
+    "form_name": "Texas Residential Lease",
+    "category": "Real Estate",
+    "description": "TX Standard Lease Agreement PDF"
+  },
+  {
+    "form_name": "New York Residential Lease",
+    "category": "Real Estate",
+    "description": "NY Apartment Lease Agreement PDF"
+  },
+  {
+    "form_name": "Florida Residential Lease",
+    "category": "Real Estate",
+    "description": "FL Standard Lease Agreement PDF"
+  },
+  {
+    "form_name": "Standard NDA Agreement",
+    "category": "Business",
+    "description": "Mutual Non-Disclosure Agreement PDF"
+  },
+  {
+    "form_name": "Independent Contractor Agreement",
+    "category": "Business",
+    "description": "Freelance/1099 Services Contract PDF"
+  },
+  {
+    "form_name": "Notice to Vacate Letter",
+    "category": "Real Estate",
+    "description": "30-Day Tenant Move-Out Notice"
+  },
+  {
+    "form_name": "Sublease Agreement",
+    "category": "Real Estate",
+    "description": "Short-Term Apartment Sublease Form"
+  },
+  {
+    "form_name": "Power of Attorney (General)",
+    "category": "Legal",
+    "description": "General Financial Power of Attorney"
+  },
+  {
+    "form_name": "Medical Release Form (HIPAA)",
+    "category": "Healthcare",
+    "description": "Authorization to Release Medical Records"
+  },
+  {
+    "form_name": "School Field Trip Permission",
+    "category": "Education",
+    "description": "Parent Consent Form PDF"
+  },
+  {
+    "form_name": "Expense Reimbursement Form",
+    "category": "Business",
+    "description": "Employee Expense Report PDF"
+  },
+  {
+    "form_name": "Direct Deposit Authorization",
+    "category": "HR",
+    "description": "Payroll Bank Routing & Account Form"
+  },
+  {
+    "form_name": "Employment Verification Letter",
+    "category": "HR",
+    "description": "HR Proof of Income Form"
+  },
+  {
+    "form_name": "Proforma Invoice Template",
+    "category": "Business",
+    "description": "Fillable Business Invoice PDF"
+  },
+  {
+    "form_name": "EU VAT Exemption Form",
+    "category": "Tax (EU)",
+    "description": "Cross-Border Reverse Charge Declaration"
+  },
+  {
+    "form_name": "UK HMRC P45 / P60 Guide",
+    "category": "Tax (UK)",
+    "description": "End of Year Tax Summary Form"
+  },
+  {
+    "form_name": "Canadian CRA TD1",
+    "category": "Tax (CA)",
+    "description": "Personal Tax Credits Return"
+  },
+  {
+    "form_name": "Rental Application Form",
+    "category": "Real Estate",
+    "description": "Standard Tenant Screening Application"
+  },
+  {
+    "form_name": "Roommate Agreement",
+    "category": "Real Estate",
+    "description": "Shared Housing Expense & House Rules"
+  },
+  {
+    "form_name": "Pet Adoption Contract",
+    "category": "Personal",
+    "description": "Standard Foster/Adoption Agreement PDF"
+  }
+]

@@ -1,0 +1,127 @@
+[
+  {
+    "task_name": "Sign PDF Without Adobe",
+    "benefit": "Add a crisp drawn or typed signature right in Chrome",
+    "local_workflow_check": "Flatten the signature layer before emailing and confirm ink contrast prints clearly"
+  },
+  {
+    "task_name": "Type on Non-Fillable PDF",
+    "benefit": "Place editable text anywhere on scanned or flat PDFs",
+    "local_workflow_check": "Verify fonts, checkboxes, and alignment in a clean print preview before sending"
+  },
+  {
+    "task_name": "Add Checkmarks to PDF",
+    "benefit": "Click to drop clean checkmarks or X marks into boxes",
+    "local_workflow_check": "Verify fonts, checkboxes, and alignment in a clean print preview before sending"
+  },
+  {
+    "task_name": "Date Stamp a PDF",
+    "benefit": "Insert today's date consistently across signature lines",
+    "local_workflow_check": "Use unambiguous ISO (YYYY-MM-DD) or spelled-out month dates to match the form instructions"
+  },
+  {
+    "task_name": "Fill Scanned PDF Form",
+    "benefit": "Add clean typed text directly over image-based PDF forms",
+    "local_workflow_check": "Verify fonts, checkboxes, and alignment in a clean print preview before sending"
+  },
+  {
+    "task_name": "Initial Every Page",
+    "benefit": "Stamp initials quickly on multi-page leases and contracts",
+    "local_workflow_check": "Verify fonts, checkboxes, and alignment in a clean print preview before sending"
+  },
+  {
+    "task_name": "Fill PDF on Chromebook",
+    "benefit": "Browser-native editing without desktop software",
+    "local_workflow_check": "Re-open the exported PDF in a separate viewer to confirm form fields stay populated"
+  },
+  {
+    "task_name": "Edit PDF Form Free No Watermark",
+    "benefit": "Save clean PDFs without giant trial logos",
+    "local_workflow_check": "Verify fonts, checkboxes, and alignment in a clean print preview before sending"
+  },
+  {
+    "task_name": "Autofill Repeated PDF Fields",
+    "benefit": "Speed up name, address, phone, and date entry",
+    "local_workflow_check": "Verify fonts, checkboxes, and alignment in a clean print preview before sending"
+  },
+  {
+    "task_name": "Cross Out Text on PDF",
+    "benefit": "Add clean strikethrough/lines on drafts",
+    "local_workflow_check": "Whiteout hides text visually rather than redacting underlying PDF data; never use it for secrets"
+  },
+  {
+    "task_name": "Fill Out Tax Forms Privately",
+    "benefit": "Edit W-9/W-4/1099 without uploading SSN to random servers",
+    "local_workflow_check": "Keep SSN/EIN/A-number offline; download the blank PDF directly from the official .gov domain"
+  },
+  {
+    "task_name": "Complete Rental Lease PDF",
+    "benefit": "Type tenant info, check clauses, and sign cleanly",
+    "local_workflow_check": "Verify page count and check all required initial boxes after saving the flattened copy"
+  },
+  {
+    "task_name": "Fill Government PDF Forms",
+    "benefit": "Save clean print-ready federal and state forms",
+    "local_workflow_check": "Keep SSN/EIN/A-number offline; download the blank PDF directly from the official .gov domain"
+  },
+  {
+    "task_name": "Sign Employment Offer Letter",
+    "benefit": "Sign and return HR PDFs in under 60 seconds",
+    "local_workflow_check": "Flatten the signature layer before emailing and confirm ink contrast prints clearly"
+  },
+  {
+    "task_name": "Sign NDA in Chrome",
+    "benefit": "Open, sign, save, and reply right from Gmail",
+    "local_workflow_check": "Flatten the signature layer before emailing and confirm ink contrast prints clearly"
+  },
+  {
+    "task_name": "Fill Medical Intake PDF",
+    "benefit": "Complete clinic PDFs ahead of your appointment",
+    "local_workflow_check": "Verify page count and check all required initial boxes after saving the flattened copy"
+  },
+  {
+    "task_name": "Fill School Permission Slip",
+    "benefit": "Type parent signature and date cleanly",
+    "local_workflow_check": "Verify fonts, checkboxes, and alignment in a clean print preview before sending"
+  },
+  {
+    "task_name": "Fill PDF Without Printing",
+    "benefit": "Go paperless right inside your browser",
+    "local_workflow_check": "Re-open the exported PDF in a separate viewer to confirm form fields stay populated"
+  },
+  {
+    "task_name": "Save Editable Copy of PDF",
+    "benefit": "Export your completed PDF in 1 click",
+    "local_workflow_check": "Verify fonts, checkboxes, and alignment in a clean print preview before sending"
+  },
+  {
+    "task_name": "Open & Edit Email PDF Attachment",
+    "benefit": "Download, fill, sign, and attach back fast",
+    "local_workflow_check": "Verify fonts, checkboxes, and alignment in a clean print preview before sending"
+  },
+  {
+    "task_name": "Complete Contractor W-9 Fast",
+    "benefit": "Fill and sign W-9s for freelance clients in seconds",
+    "local_workflow_check": "Keep SSN/EIN/A-number offline; download the blank PDF directly from the official .gov domain"
+  },
+  {
+    "task_name": "Fill Out USCIS Forms",
+    "benefit": "Type neatly in official immigration PDF fields",
+    "local_workflow_check": "Keep SSN/EIN/A-number offline; download the blank PDF directly from the official .gov domain"
+  },
+  {
+    "task_name": "Add Whiteout Box to PDF",
+    "benefit": "Cover minor typos before typing corrections",
+    "local_workflow_check": "Whiteout hides text visually rather than redacting underlying PDF data; never use it for secrets"
+  },
+  {
+    "task_name": "Sign Invoice PDF",
+    "benefit": "Approve vendor invoices in Chrome",
+    "local_workflow_check": "Flatten the signature layer before emailing and confirm ink contrast prints clearly"
+  },
+  {
+    "task_name": "Batch Sign Contracts",
+    "benefit": "Reusable signature saves hours every month",
+    "local_workflow_check": "Flatten the signature layer before emailing and confirm ink contrast prints clearly"
+  }
+]

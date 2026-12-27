@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://document-software.github.io/free-pdf-filler-signer/sitemap.xml
