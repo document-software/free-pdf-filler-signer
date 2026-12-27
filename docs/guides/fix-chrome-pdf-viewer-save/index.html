@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Save Filled PDF Forms Without Losing Data</title>
-  <meta name="description" content="Avoid losing work when closing tabs by exporting flattened completed copies." />
+  <meta name="description" content="Fix the classic Chrome PDF bug where typed form fields look blank after saving, and make sure every text entry, checkmark, and signature stays locked." />
   <link rel="canonical" href="https://document-software.github.io/free-pdf-filler-signer/guides/fix-chrome-pdf-viewer-save/" />
   <link rel="icon" type="image/png" href="../../assets/icon-32.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Save Filled PDF Forms Without Losing Data" />
-  <meta property="og:description" content="Avoid losing work when closing tabs by exporting flattened completed copies." />
+  <meta property="og:description" content="Fix the classic Chrome PDF bug where typed form fields look blank after saving, and make sure every text entry, checkmark, and signature stays locked." />
   <meta property="og:url" content="https://document-software.github.io/free-pdf-filler-signer/guides/fix-chrome-pdf-viewer-save/" />
   <meta property="og:image" content="https://document-software.github.io/free-pdf-filler-signer/assets/screenshots/screenshot-1.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -19,6 +19,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../../assets/style.css" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PDF Filler: Fill, Edit & Sign PDF","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Edge, Brave","url":"https://document-software.github.io/free-pdf-filler-signer/","installUrl":"https://chromewebstore.google.com/detail/dncjocbnopnngelefmldfpckbjlfegei","downloadUrl":"https://chromewebstore.google.com/detail/dncjocbnopnngelefmldfpckbjlfegei","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Fill, edit, checkmark & e-sign any PDF form right inside Chrome","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"5"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why do recipients say my filled PDF looks blank?","acceptedAnswer":{"@type":"Answer","text":"Usually because the PDF was saved with unflattened form annotations or filled inside a browser preview that did not commit changes."}},{"@type":"Question","name":"Does Print-to-PDF fix blank fields?","acceptedAnswer":{"@type":"Answer","text":"Sometimes, though it can resize margins and break official government barcodes. Exporting a flattened copy with PDF Filler preserves exact dimensions."}},{"@type":"Question","name":"Can I recover edits from a closed temporary tab?","acceptedAnswer":{"@type":"Answer","text":"Unfortunately browser temp tabs rarely keep unsaved edits. Always download and save locally first."}},{"@type":"Question","name":"Does PDF Filler work on Chromebooks?","acceptedAnswer":{"@type":"Answer","text":"Yes. It solves ChromeOS PDF saving issues directly inside Chrome."}},{"@type":"Question","name":"Will watermarks appear on the exported file?","acceptedAnswer":{"@type":"Answer","text":"No. Saved copies stay completely clean."}},{"@type":"Question","name":"Should I keep an unflattened copy too?","acceptedAnswer":{"@type":"Answer","text":"For templates you reuse often, keep a blank original copy alongside your finished flattened PDF."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -49,14 +50,14 @@
     <div class="hero-copy">
       <div class="hero-head-group">
         <h1>Chrome PDF Viewer Lost Your Typed Text? How to Save Safely</h1>
-        <p class="lead">Avoid losing work when closing tabs by exporting flattened completed copies.</p>
+        <p class="lead">Fix the classic Chrome PDF bug where typed form fields look blank after saving, and make sure every text entry, checkmark, and signature stays locked in place.</p>
         <div class="cta-row">
           <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/dncjocbnopnngelefmldfpckbjlfegei?utm_source=github_pages&amp;utm_medium=guide_hero&amp;utm_campaign=document-software__free-pdf-filler-signer&amp;utm_content=guides-fix-chrome-pdf-viewer-save" target="_blank" rel="noopener">Add to Chrome</a>
           <a class="btn btn--secondary" href="../../compare/">Compare alternatives</a>
         </div>
       </div>
       <div class="hero-facts">
-        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Guide</span></div>
+        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Practical guide</span></div>
         <div class="fact-cell"><span class="fact-label">Account needed</span><span class="fact-value">No</span></div>
         <div class="fact-cell"><span class="fact-label">Chrome Store</span><span class="fact-value">5.0 / 5 (5)</span></div>
       </div>
@@ -70,7 +71,7 @@
           </div>
         </div>
         <div class="slab-preview">
-          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Guide</span></div>
+          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Chrome PDF guide</span></div>
           <div class="preview-row"><span class="preview-key">Price</span><span class="preview-val">Free ($0)</span></div>
           <div class="preview-row"><span class="preview-key">Browser</span><span class="preview-val">Chrome, Edge, Brave</span></div>
         </div>
@@ -83,11 +84,40 @@
 </section>
 <section class="sheet sheet--paper-2">
   <div class="container">
+    <div class="section-head">
+      <h2>Key things to know</h2>
+      <p>Updated December 2026 for local Chrome PDF workflows.</p>
+    </div>
+    <div class="grid-2">
+      <div class="well"><h3>Why Chrome loses edits</h3><p>Chrome&#x27;s built-in viewer handles only basic AcroForm fields and sometimes saves edits inconsistently depending on the PDF structure or download toggle.</p></div>
+      <div class="well"><h3>Flat vs interactive forms</h3><p>If a PDF is scanned or flat, Chrome cannot type on it at all. You need an overlay editor that places crisp vector elements directly on the page.</p></div>
+      <div class="well"><h3>Always flatten before sending</h3><p>Even after saving, unflattened annotations can look blank inside Apple Preview, Gmail preview, or HR applicant portals.</p></div>
+      <div class="well"><h3>The 5-second verification habit</h3><p>Reopen your exported PDF inside a fresh viewer tab before attaching it to an email or upload portal to confirm zero missing boxes.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet">
+  <div class="container">
+    <div class="section-head">
+      <h2>How to stop losing PDF edits in Chrome</h2>
+      <p>Run through these quick checks before sending your finished PDF.</p>
+    </div>
+    <ul class="checklist">
+          <li>Download the PDF to your local computer instead of typing inside a temporary email preview tab.</li>
+          <li>Rename the blank file before editing so you always keep an untouched backup copy.</li>
+          <li>Fill text, checkmarks, dates, and signatures inside Chrome using PDF Filler.</li>
+          <li>Export a flattened copy rather than relying on browser Print-to-PDF tricks that blur forms.</li>
+          <li>Reopen the saved file once from Downloads to verify every single field stays visible.</li>
+    </ul>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
     <div class="section-head"><h2>Setup in 3 steps</h2><p>Fast setup inside any Chromium browser.</p></div>
     <ol class="grid-3 list-steps">
       <li class="well"><h3>1. Install PDF Filler</h3><p>Add PDF Filler: Fill, Edit &amp; Sign PDF free from the <a href="https://chromewebstore.google.com/detail/dncjocbnopnngelefmldfpckbjlfegei?utm_source=github_pages&amp;utm_medium=guide_steps-inline&amp;utm_campaign=document-software__free-pdf-filler-signer&amp;utm_content=guides-fix-chrome-pdf-viewer-save" target="_blank" rel="noopener">Chrome Web Store</a>.</p></li>
-      <li class="well"><h3>2. Open the target page</h3><p>Visit the site or document covered in this guide.</p></li>
-      <li class="well"><h3>3. Run in one click</h3><p>Fill, annotate, add checkmarks, and sign any PDF form inside Chrome free with no watermark and no Adobe subscription. Includes 60 official US/EU/UK/CA tax, USCIS, and lease form guides plus 25 task workflows.</p></li>
+      <li class="well"><h3>2. Open your PDF in Chrome</h3><p>Download the blank or received PDF to your computer and open it in a normal browser tab.</p></li>
+      <li class="well"><h3>3. Edit, sign, and flatten</h3><p>Fill text, drop checkmarks, add your signature and date, and export a clean watermark-free flattened copy.</p></li>
     </ol>
     <div class="more-row">
       <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/dncjocbnopnngelefmldfpckbjlfegei?utm_source=github_pages&amp;utm_medium=guide_steps&amp;utm_campaign=document-software__free-pdf-filler-signer&amp;utm_content=guides-fix-chrome-pdf-viewer-save" target="_blank" rel="noopener">Add to Chrome</a>
@@ -96,7 +126,20 @@
 </section>
 <section class="sheet">
   <div class="container">
-    <div class="section-head"><h2>Related guides</h2><p>Jump straight into specific workflows.</p></div>
+    <div class="section-head"><h2>Frequently asked questions</h2><p>Common questions about this workflow.</p></div>
+    <div class="faq-list">
+      <div class="faq-item"><h3>Why do recipients say my filled PDF looks blank?</h3><p>Usually because the PDF was saved with unflattened form annotations or filled inside a browser preview that did not commit changes.</p></div>
+      <div class="faq-item"><h3>Does Print-to-PDF fix blank fields?</h3><p>Sometimes, though it can resize margins and break official government barcodes. Exporting a flattened copy with PDF Filler preserves exact dimensions.</p></div>
+      <div class="faq-item"><h3>Can I recover edits from a closed temporary tab?</h3><p>Unfortunately browser temp tabs rarely keep unsaved edits. Always download and save locally first.</p></div>
+      <div class="faq-item"><h3>Does PDF Filler work on Chromebooks?</h3><p>Yes. It solves ChromeOS PDF saving issues directly inside Chrome.</p></div>
+      <div class="faq-item"><h3>Will watermarks appear on the exported file?</h3><p>No. Saved copies stay completely clean.</p></div>
+      <div class="faq-item"><h3>Should I keep an unflattened copy too?</h3><p>For templates you reuse often, keep a blank original copy alongside your finished flattened PDF.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
+    <div class="section-head"><h2>Related guides</h2><p>Jump straight into specific forms and tasks.</p></div>
     <div class="directory-grid">
       <a class="directory-link" href="../../fill-form/w-9-online-free/"><span class="dir-name">IRS Form W-9</span><span class="dir-meta"></span></a>
       <a class="directory-link" href="../../fill-form/w-4-online-free/"><span class="dir-name">IRS Form W-4</span><span class="dir-meta"></span></a>

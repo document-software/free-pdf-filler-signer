@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Fill Flat &amp; Scanned PDFs Without Adobe Pro</title>
-  <meta name="description" content="Why some PDFs don&#x27;t let you click inside boxes, and how overlay typing fixes it instantly." />
+  <meta name="description" content="Learn the difference between fillable AcroForm PDFs, flat scanned PDFs, and flattened final exports so your forms stay readable on every device." />
   <link rel="canonical" href="https://document-software.github.io/free-pdf-filler-signer/guides/flat-vs-fillable-pdf/" />
   <link rel="icon" type="image/png" href="../../assets/icon-32.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Fill Flat &amp; Scanned PDFs Without Adobe Pro" />
-  <meta property="og:description" content="Why some PDFs don&#x27;t let you click inside boxes, and how overlay typing fixes it instantly." />
+  <meta property="og:description" content="Learn the difference between fillable AcroForm PDFs, flat scanned PDFs, and flattened final exports so your forms stay readable on every device." />
   <meta property="og:url" content="https://document-software.github.io/free-pdf-filler-signer/guides/flat-vs-fillable-pdf/" />
   <meta property="og:image" content="https://document-software.github.io/free-pdf-filler-signer/assets/screenshots/screenshot-1.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -19,6 +19,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../../assets/style.css" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PDF Filler: Fill, Edit & Sign PDF","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Edge, Brave","url":"https://document-software.github.io/free-pdf-filler-signer/","installUrl":"https://chromewebstore.google.com/detail/dncjocbnopnngelefmldfpckbjlfegei","downloadUrl":"https://chromewebstore.google.com/detail/dncjocbnopnngelefmldfpckbjlfegei","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Fill, edit, checkmark & e-sign any PDF form right inside Chrome","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"5"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How can I tell if a PDF is fillable or flat?","acceptedAnswer":{"@type":"Answer","text":"Click inside a blank line in Chrome. If a blue highlight box and typing cursor appear, it is fillable; otherwise it is flat or scanned."}},{"@type":"Question","name":"Can I edit a flattened PDF afterward?","acceptedAnswer":{"@type":"Answer","text":"You cannot edit flattened text inside the original field box, though you can still place clean overlays or start from your blank backup copy."}},{"@type":"Question","name":"Does flattening shrink file quality?","acceptedAnswer":{"@type":"Answer","text":"No. PDF Filler preserves crisp page layouts and sharp vector text."}},{"@type":"Question","name":"Why do HR and IRS payers prefer flattened PDFs?","acceptedAnswer":{"@type":"Answer","text":"Flattened files display identically across Windows, Mac, Linux, iOS, and automated intake systems."}},{"@type":"Question","name":"Is PDF Filler free for both flat and fillable PDFs?","acceptedAnswer":{"@type":"Answer","text":"Yes. Works on both with zero watermarks."}},{"@type":"Question","name":"Does flattening remove hidden metadata or redact secrets?","acceptedAnswer":{"@type":"Answer","text":"No. Use dedicated redaction tools if you must permanently scrub confidential text."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -49,14 +50,14 @@
     <div class="hero-copy">
       <div class="hero-head-group">
         <h1>How to Type on a Non-Fillable / Scanned PDF in Chrome</h1>
-        <p class="lead">Why some PDFs don&#x27;t let you click inside boxes, and how overlay typing fixes it instantly.</p>
+        <p class="lead">Learn the difference between fillable AcroForm PDFs, flat scanned PDFs, and flattened final exports so your forms stay readable on every device.</p>
         <div class="cta-row">
           <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/dncjocbnopnngelefmldfpckbjlfegei?utm_source=github_pages&amp;utm_medium=guide_hero&amp;utm_campaign=document-software__free-pdf-filler-signer&amp;utm_content=guides-flat-vs-fillable-pdf" target="_blank" rel="noopener">Add to Chrome</a>
           <a class="btn btn--secondary" href="../../compare/">Compare alternatives</a>
         </div>
       </div>
       <div class="hero-facts">
-        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Guide</span></div>
+        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Practical guide</span></div>
         <div class="fact-cell"><span class="fact-label">Account needed</span><span class="fact-value">No</span></div>
         <div class="fact-cell"><span class="fact-label">Chrome Store</span><span class="fact-value">5.0 / 5 (5)</span></div>
       </div>
@@ -70,7 +71,7 @@
           </div>
         </div>
         <div class="slab-preview">
-          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Guide</span></div>
+          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Chrome PDF guide</span></div>
           <div class="preview-row"><span class="preview-key">Price</span><span class="preview-val">Free ($0)</span></div>
           <div class="preview-row"><span class="preview-key">Browser</span><span class="preview-val">Chrome, Edge, Brave</span></div>
         </div>
@@ -83,11 +84,40 @@
 </section>
 <section class="sheet sheet--paper-2">
   <div class="container">
+    <div class="section-head">
+      <h2>Key things to know</h2>
+      <p>Updated December 2026 for local Chrome PDF workflows.</p>
+    </div>
+    <div class="grid-2">
+      <div class="well"><h3>Fillable (AcroForm) PDFs</h3><p>Contain built-in interactive text fields and clickable checkboxes created in tools like Acrobat or InDesign. Great for typing, though browsers sometimes drop unsaved fields.</p></div>
+      <div class="well"><h3>Flat / Scanned PDFs</h3><p>Static pages or scanned images with zero clickable fields. Most native viewers refuse to type on them, requiring an overlay tool like PDF Filler.</p></div>
+      <div class="well"><h3>Flattened final PDFs</h3><p>Merge all typed text, checkmarks, dates, and signatures permanently into the page content so recipients see identical output everywhere.</p></div>
+      <div class="well"><h3>Security note on flattening</h3><p>Flattening prevents casual editing and display bugs, though it is not encryption or password protection. Keep sensitive files on secure channels.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet">
+  <div class="container">
+    <div class="section-head">
+      <h2>When to use each PDF type</h2>
+      <p>Run through these quick checks before sending your finished PDF.</p>
+    </div>
+    <ul class="checklist">
+          <li>Download fillable official PDFs straight from .gov sites whenever available.</li>
+          <li>Use PDF Filler overlay tools whenever a form arrives as a flat or scanned image PDF.</li>
+          <li>Keep one untouched blank copy in case you need to fix a mistake later.</li>
+          <li>Export a flattened copy immediately before emailing a signed contract, lease, or tax form.</li>
+          <li>Check text alignment and checkbox visibility once after flattening.</li>
+    </ul>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
     <div class="section-head"><h2>Setup in 3 steps</h2><p>Fast setup inside any Chromium browser.</p></div>
     <ol class="grid-3 list-steps">
       <li class="well"><h3>1. Install PDF Filler</h3><p>Add PDF Filler: Fill, Edit &amp; Sign PDF free from the <a href="https://chromewebstore.google.com/detail/dncjocbnopnngelefmldfpckbjlfegei?utm_source=github_pages&amp;utm_medium=guide_steps-inline&amp;utm_campaign=document-software__free-pdf-filler-signer&amp;utm_content=guides-flat-vs-fillable-pdf" target="_blank" rel="noopener">Chrome Web Store</a>.</p></li>
-      <li class="well"><h3>2. Open the target page</h3><p>Visit the site or document covered in this guide.</p></li>
-      <li class="well"><h3>3. Run in one click</h3><p>Fill, annotate, add checkmarks, and sign any PDF form inside Chrome free with no watermark and no Adobe subscription. Includes 60 official US/EU/UK/CA tax, USCIS, and lease form guides plus 25 task workflows.</p></li>
+      <li class="well"><h3>2. Open your PDF in Chrome</h3><p>Download the blank or received PDF to your computer and open it in a normal browser tab.</p></li>
+      <li class="well"><h3>3. Edit, sign, and flatten</h3><p>Fill text, drop checkmarks, add your signature and date, and export a clean watermark-free flattened copy.</p></li>
     </ol>
     <div class="more-row">
       <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/dncjocbnopnngelefmldfpckbjlfegei?utm_source=github_pages&amp;utm_medium=guide_steps&amp;utm_campaign=document-software__free-pdf-filler-signer&amp;utm_content=guides-flat-vs-fillable-pdf" target="_blank" rel="noopener">Add to Chrome</a>
@@ -96,7 +126,20 @@
 </section>
 <section class="sheet">
   <div class="container">
-    <div class="section-head"><h2>Related guides</h2><p>Jump straight into specific workflows.</p></div>
+    <div class="section-head"><h2>Frequently asked questions</h2><p>Common questions about this workflow.</p></div>
+    <div class="faq-list">
+      <div class="faq-item"><h3>How can I tell if a PDF is fillable or flat?</h3><p>Click inside a blank line in Chrome. If a blue highlight box and typing cursor appear, it is fillable; otherwise it is flat or scanned.</p></div>
+      <div class="faq-item"><h3>Can I edit a flattened PDF afterward?</h3><p>You cannot edit flattened text inside the original field box, though you can still place clean overlays or start from your blank backup copy.</p></div>
+      <div class="faq-item"><h3>Does flattening shrink file quality?</h3><p>No. PDF Filler preserves crisp page layouts and sharp vector text.</p></div>
+      <div class="faq-item"><h3>Why do HR and IRS payers prefer flattened PDFs?</h3><p>Flattened files display identically across Windows, Mac, Linux, iOS, and automated intake systems.</p></div>
+      <div class="faq-item"><h3>Is PDF Filler free for both flat and fillable PDFs?</h3><p>Yes. Works on both with zero watermarks.</p></div>
+      <div class="faq-item"><h3>Does flattening remove hidden metadata or redact secrets?</h3><p>No. Use dedicated redaction tools if you must permanently scrub confidential text.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
+    <div class="section-head"><h2>Related guides</h2><p>Jump straight into specific forms and tasks.</p></div>
     <div class="directory-grid">
       <a class="directory-link" href="../../fill-form/w-9-online-free/"><span class="dir-name">IRS Form W-9</span><span class="dir-meta"></span></a>
       <a class="directory-link" href="../../fill-form/w-4-online-free/"><span class="dir-name">IRS Form W-4</span><span class="dir-meta"></span></a>
